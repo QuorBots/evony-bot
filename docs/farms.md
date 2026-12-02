@@ -1,4 +1,4 @@
-# Evony farm accounts and alts on one PC
+# Evony auto farm: farm accounts and alts on one PC
 
 ## A farm's jobs
 
@@ -25,4 +25,4 @@ A key has no account limit. Set up one farm, then **Copy setup to...** the other
 
 ---
 
-On the website: [Evony farm accounts and alts on one PC](https://quorbots.com/evony-bot/#farms). Back to [the Evony bot's documentation](../README.md).
+On the website: [Evony auto farm: farm accounts and alts on one PC](https://quorbots.com/evony-bot/#farms). Back to [the Evony bot's documentation](../README.md).

@@ -2,7 +2,7 @@
 
 ## Sign in once
 
-Open the emulator in MuMu Player and start Evony. The first time, it downloads its own update: let that finish. Sign in the way you normally do, with Google Play Games or the account you linked. Playing as a guest? Evony itself warns that a guest's progress is kept only on that device, so link the account in the game's settings before you move it to an emulator.
+Open the emulator in MuMu Player or LDPlayer and start Evony. The first time, it downloads its own update: let that finish. Sign in the way you normally do, with Google Play Games or the account you linked. Playing as a guest? Evony itself warns that a guest's progress is kept only on that device, so link the account in the game's settings before you move it to an emulator.
 
 A brand-new account? Play Evony's opening tutorial yourself first. QuorBots takes over from your city once the tutorial is done.
 

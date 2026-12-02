@@ -10,19 +10,19 @@ Yes, with Renew Bubble. It puts on one of your own Truce Agreements when the shi
 
 ## How do I set up the Evony bot on my PC?
 
-Install MuMu Player and QuorBots, and start the free trial. QuorBots' Install page makes a MuMu instance and puts Evony: The King's Return on it. Sign in to your account there once, add the account in QuorBots, tick the actions you want and press Start. [The setup section](setup.md) has every step.
+Install MuMu Player (or LDPlayer) and QuorBots, and start the free trial. QuorBots' Install page makes an emulator and puts Evony: The King's Return on it. Sign in to your account there once, add the account in QuorBots, tick the actions you want and press Start. [The setup section](setup.md) has every step.
 
 ## Is QuorBots a Discord bot?
 
-No. A Discord bot for Evony posts reminders, gift codes and calculators in a Discord server. QuorBots plays Evony itself, in MuMu Player on your Windows PC, one account after another.
+No. A Discord bot for Evony posts reminders, gift codes and calculators in a Discord server. QuorBots plays Evony itself, in MuMu Player or LDPlayer on your Windows PC, one account after another.
 
 ## Does it work with BlueStacks, LDPlayer or on a Mac?
 
-No. QuorBots runs on a Windows 10 or 11 PC (64-bit) and plays in MuMu Player, the free Android emulator. It makes and sizes the MuMu instances for you, so there are no emulator settings to learn.
+LDPlayer, yes; BlueStacks and a Mac, no. QuorBots runs on a Windows 10 or 11 PC (64-bit) and plays in MuMu Player or LDPlayer 14, both free Android emulators: pick one at the top of QuorBots' Settings page, and every account plays in that one. It makes and sizes the instances for you, so there are no emulator settings to learn. Other emulators are not supported.
 
-## Is QuorBots an Evony auto clicker?
+## Is QuorBots an Evony auto clicker or macro?
 
-No, it does more. An auto clicker repeats the taps you recorded, whatever the game is showing. QuorBots has a job for each thing you would do yourself: you tick the jobs on each account and set their options, and each one ends Done, Nothing to do, or Not done with the reason. It runs on a Windows PC in MuMu Player; it is not an app for an iPhone or an Android phone.
+No, it does more. An auto clicker or a macro repeats the taps you recorded, whatever the game is showing. QuorBots has a job for each thing you would do yourself: you tick the jobs on each account and set their options, and each one ends Done, Nothing to do, or Not done with the reason. It runs on a Windows PC in MuMu Player or LDPlayer; it is not an app for an iPhone or an Android phone.
 
 ## Will it spend my gems?
 
